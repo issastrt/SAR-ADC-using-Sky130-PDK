@@ -1,6 +1,6 @@
 ** sch_path: /home/issa/cace/gold-thesis/SAR-ADC-using-Sky130-PDK/xschem/SAR-ADC-using-Sky130-PDK.sch
-.subckt SAR-ADC-using-Sky130-PDK VDD Vin Q0 Vbias EN Q1 CLK Q2 Q3 Q4 Q5 Q6 Q7 GND
-*.PININFO EN:I CLK:I VDD:I Vin:I Q0:O Q2:O Q3:O Q4:O Q5:O Q6:O Q7:O Q1:O Vbias:I GND:I
+.subckt SAR-ADC-using-Sky130-PDK VDD Vin Q0 Vbias EN Q1 CLK Q2 Q3 Q4 Q5 Q6 Q7 GND Vref
+*.PININFO EN:I CLK:I VDD:I Vin:I Q0:O Q2:O Q3:O Q4:O Q5:O Q6:O Q7:O Q1:O Vbias:I GND:I Vref:I
 x2 net23 Compout Q0 net1 net32 FFCLR GND VDD D_FlipFlop_for_Ring
 x4 net19 Compout Q2 net2 net33 FFCLR GND VDD D_FlipFlop_for_Ring
 x5 net17 Compout Q3 net3 net34 FFCLR GND VDD D_FlipFlop_for_Ring
@@ -14,7 +14,7 @@ x19 net22 net21 net31 GND VDD Nand_Gate
 x20 net20 net19 net25 GND VDD Nand_Gate
 x21 net18 net17 net26 GND VDD Nand_Gate
 x10 net30 CLK net1 GND VDD And_Gate
-x27 DACout Q7 Q6 Q5 Q4 Q3 Q2 Q1 Q0 GND VDD CDAC8_v2
+x27 DACout Q7 Q6 Q5 Q4 Q3 Q2 Q1 Q0 GND VDD Vref CDAC8_v2
 x1 Compout DACout Vin VDD Vbias comparator
 x26 VDD net11 net9 net13 net14 net15 net16 net10 net18 net19 net20 net21 net22 net23 FFCLR net12 net17 CLK EN GND
 + RING_COUNTER_FINAL
@@ -93,19 +93,19 @@ XM6 Vout net1 GND GND sky130_fd_pr__nfet_g5v0d10v5 L=1.44 W=1.44 nf=1 ad=0.4176 
 .ends
 
 
-* expanding   symbol:  CDAC8_v2.sym # of pins=11
+* expanding   symbol:  CDAC8_v2.sym # of pins=12
 ** sym_path: /home/issa/cace/gold-thesis/SAR-ADC-using-Sky130-PDK/xschem/CDAC8_v2.sym
 ** sch_path: /home/issa/cace/gold-thesis/SAR-ADC-using-Sky130-PDK/xschem/CDAC8_v2.sch
-.subckt CDAC8_v2 OUT b7 b6 b5 b4 b3 b2 b1 b0 GND VDD
-*.PININFO b0:I b1:I b2:I b3:I b4:I b5:I b6:I b7:I VDD:I GND:I OUT:O
-x1 VDD GND net1 b0 VDD GND switch_symbol
-x2 VDD GND net2 b1 VDD GND switch_symbol
-x3 VDD GND net3 b2 VDD GND switch_symbol
-x4 VDD GND net4 b3 VDD GND switch_symbol
-x5 VDD GND net5 b4 VDD GND switch_symbol
-x6 VDD GND net6 b5 VDD GND switch_symbol
-x7 VDD GND net7 b6 VDD GND switch_symbol
-x8 VDD GND net8 b7 VDD GND switch_symbol
+.subckt CDAC8_v2 OUT b7 b6 b5 b4 b3 b2 b1 b0 GND VDD Vref
+*.PININFO b0:I b1:I b2:I b3:I b4:I b5:I b6:I b7:I VDD:I GND:I OUT:O Vref:I
+x1 Vref GND net1 b0 VDD GND switch_symbol
+x2 Vref GND net2 b1 VDD GND switch_symbol
+x3 Vref GND net3 b2 VDD GND switch_symbol
+x4 Vref GND net4 b3 VDD GND switch_symbol
+x5 Vref GND net5 b4 VDD GND switch_symbol
+x6 Vref GND net6 b5 VDD GND switch_symbol
+x7 Vref GND net7 b6 VDD GND switch_symbol
+x8 Vref GND net8 b7 VDD GND switch_symbol
 XC0 OUT net1 sky130_fd_pr__cap_mim_m3_1 W=6.88 L=6.88 MF=1 m=1
 XC1 OUT net2 sky130_fd_pr__cap_mim_m3_1 W=6.88 L=6.88 MF=2 m=2
 XC2 OUT net3 sky130_fd_pr__cap_mim_m3_1 W=6.88 L=6.88 MF=4 m=4
@@ -238,5 +238,4 @@ XM6 net1 Vref GND GND sky130_fd_pr__nfet_g5v0d10v5 L=1.44 W=1.44 nf=1 ad=0.4176 
 + nrs=0.201388888888889 sa=0 sb=0 sd=0 mult=1 m=1
 .ends
 
-.GLOBAL VDD
 .GLOBAL GND

@@ -44,7 +44,7 @@ C {devices/code_shown.sym} -1335 -290 0 0 {name=Commands only_toplevel=true valu
 .include /foss/designs/gold_thesis/SAR-ADC-using-Sky130-PDK/netlist/rcx/SAR-ADC-using-Sky130-PDK.spice
 .option 
 .control
-  save V(Q7) V(Q6) V(Q5) V(Q4) V(Q3) V(Q2) V(Q1) V(Q0) V(Vin)
+  save all
   tran 0.5u 42.5u uic
   write SAR-ADC-using-Sky130-PDK_tb.raw
   
@@ -69,3 +69,4 @@ C {devices/gnd.sym} -460 -10 0 0 {name=l3 lab=GND}
 C {sky130_fd_pr/corner.sym} -210 -250 0 0 {name=CORNER only_toplevel=true corner=tt}
 C {title.sym} -1200 260 0 0 {name=l4 author="Daiz, Madrazo, Manahan, Sta Rita"}
 C {devices/vsource.sym} -1320 -50 0 0 {name=VVin value="PWL(0 0.007 8.5u 0.007 8.500001u 0.9 17u 0.9 17.00001u 1 25.5u 1 25.50001u 1.793 34u 1.793 34.00001u 1.8 42.5u 1.8)" savecurrent=false}
+C {devices/lab_wire.sym} -460 -110 0 0 {name=p13 sig_type=std_logic lab=VDD}

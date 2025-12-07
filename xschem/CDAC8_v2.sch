@@ -27,53 +27,53 @@ lab=#net7}
 N 7190 -910 7190 -870 {
 lab=#net8}
 N 8990 -610 9030 -610 {
-lab=VDD}
+lab=b0}
 N 8990 -810 8990 -610 {
-lab=VDD}
+lab=b0}
 N 8950 -810 8990 -810 {
-lab=VDD}
+lab=b0}
 N 8950 -790 8950 -550 {
 lab=GND}
 N 8950 -550 9030 -550 {
 lab=GND}
 N 8590 -610 8990 -610 {
-lab=VDD}
+lab=b0}
 N 8750 -810 8750 -610 {
-lab=VDD}
+lab=b0}
 N 8710 -790 8710 -550 {
 lab=GND}
 N 8540 -550 8950 -550 {
 lab=GND}
 N 8190 -610 8590 -610 {
-lab=VDD}
+lab=b0}
 N 8510 -810 8510 -610 {
-lab=VDD}
+lab=b0}
 N 8470 -810 8510 -810 {
-lab=VDD}
+lab=b0}
 N 7770 -610 8190 -610 {
-lab=VDD}
+lab=b0}
 N 8270 -810 8270 -610 {
-lab=VDD}
+lab=b0}
 N 8230 -810 8270 -810 {
-lab=VDD}
+lab=b0}
 N 7990 -810 8030 -810 {
-lab=VDD}
+lab=b0}
 N 8030 -810 8030 -610 {
-lab=VDD}
+lab=b0}
 N 7370 -610 7770 -610 {
-lab=VDD}
+lab=b0}
 N 7750 -810 7790 -810 {
-lab=VDD}
+lab=b0}
 N 7790 -810 7790 -610 {
-lab=VDD}
+lab=b0}
 N 7510 -810 7550 -810 {
-lab=VDD}
+lab=b0}
 N 7550 -810 7550 -610 {
-lab=VDD}
+lab=b0}
 N 7270 -810 7310 -810 {
-lab=VDD}
+lab=b0}
 N 7310 -810 7310 -610 {
-lab=VDD}
+lab=b0}
 N 7270 -790 7270 -570 {
 lab=GND}
 N 7270 -570 7270 -550 {
@@ -91,11 +91,11 @@ lab=GND}
 N 8470 -790 8470 -550 {
 lab=GND}
 N 8710 -810 8750 -810 {
-lab=VDD}
+lab=b0}
 N 7270 -550 8540 -550 {
 lab=GND}
 N 7310 -610 7370 -610 {
-lab=VDD}
+lab=b0}
 N 7110 -710 8790 -710 {
 lab=VDD}
 N 7110 -690 8790 -690 {
@@ -126,7 +126,6 @@ C {devices/ipin.sym} 7830 -810 0 0 {name=b4 lab=b4
 C {devices/ipin.sym} 7590 -810 0 0 {name=b5 lab=b5}
 C {devices/ipin.sym} 7350 -810 0 0 {name=b6 lab=b6}
 C {devices/ipin.sym} 7110 -810 0 0 {name=b7 lab=b7}
-C {devices/vdd.sym} 9030 -610 0 0 {name=l6 lab=VDD}
 C {devices/vdd.sym} 9030 -550 0 0 {name=l1 lab=GND}
 C {devices/ipin.sym} 7110 -710 0 0 {name=b8 lab=VDD}
 C {devices/ipin.sym} 7110 -690 0 0 {name=b9 lab=GND}
@@ -142,3 +141,4 @@ C {sky130_fd_pr/cap_mim_m3_1.sym} 7190 -940 0 0 {name=C7 model=cap_mim_m3_1 W=6.
 C {sky130_fd_pr/cap_mim_m3_1.sym} 7450 -330 0 0 {name=C8 model=cap_mim_m3_1 W=6.88 L=6.88 MF=68 spiceprefix=X}
 C {lab_wire.sym} 7450 -390 0 0 {name=p1 sig_type=std_logic lab=GND}
 C {lab_wire.sym} 7450 -270 2 0 {name=p2 sig_type=std_logic lab=GND}
+C {devices/ipin.sym} 9030 -610 2 0 {name=b11 lab=Vref}

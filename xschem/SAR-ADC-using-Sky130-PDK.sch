@@ -514,3 +514,4 @@ C {devices/lab_wire.sym} 2510 1220 0 0 {name=p70 sig_type=std_logic lab=GND}
 C {And_Gate.sym} 2590 1300 2 1 {name=x17}
 C {devices/lab_wire.sym} 2510 1460 0 0 {name=p71 sig_type=std_logic lab=VDD}
 C {devices/lab_wire.sym} 2510 1440 0 0 {name=p72 sig_type=std_logic lab=GND}
+C {devices/ipin.sym} 3060 -290 0 0 {name=p77 sig_type=std_logic lab=Vref}
