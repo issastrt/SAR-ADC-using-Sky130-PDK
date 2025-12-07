@@ -14,7 +14,7 @@ XXM1 VDD Vout VDD Vin sky130_fd_pr__pfet_g5v0d10v5_CY7YBN
 XXM2 GND Vin Vout GND sky130_fd_pr__nfet_g5v0d10v5_3Y2F6P
 .ends
 
-.subckt Nand_Gate GND A B Vout VDD
+.subckt Nand_Gate GND A Vout B VDD
 XXM1 VDD Vout VDD B sky130_fd_pr__pfet_g5v0d10v5_CY7YBN
 XXM2 Vout VDD VDD A sky130_fd_pr__pfet_g5v0d10v5_CY7YBN
 XXM3 m1_2428_n226# B Vout GND sky130_fd_pr__nfet_g5v0d10v5_3Y2F6P
@@ -23,7 +23,7 @@ XXM4 GND A m1_2428_n226# GND sky130_fd_pr__nfet_g5v0d10v5_3Y2F6P
 
 .subckt And_Gate VDD A Vout B GND
 XInverter_0 GND VDD Vout Inverter_0/Vin Inverter
-XNand_Gate_0 GND A B Inverter_0/Vin VDD Nand_Gate
+XNand_Gate_0 GND A Inverter_0/Vin B VDD Nand_Gate
 .ends
 
 .subckt x3-input-nand GND A Vout B C VDD
@@ -44,8 +44,8 @@ X3-input-nand_3 GND nCLR Nand_Gate_1/A 3-input-nand_3/B Nand_Gate_0/A VDD x3-inp
 X3-input-nand_2 GND nPRE Nand_Gate_0/A 3-input-nand_2/B Nand_Gate_1/A VDD x3-input-nand
 X3-input-nand_4 GND nPRE Q Nand_Gate_0/Vout Qbar VDD x3-input-nand
 X3-input-nand_5 GND nCLR Qbar Nand_Gate_1/Vout Q VDD x3-input-nand
-XNand_Gate_0 GND Nand_Gate_0/A Nand_Gate_1/B Nand_Gate_0/Vout VDD Nand_Gate
-XNand_Gate_1 GND Nand_Gate_1/A Nand_Gate_1/B Nand_Gate_1/Vout VDD Nand_Gate
+XNand_Gate_0 GND Nand_Gate_0/A Nand_Gate_0/Vout Nand_Gate_1/B VDD Nand_Gate
+XNand_Gate_1 GND Nand_Gate_1/A Nand_Gate_1/Vout Nand_Gate_1/B VDD Nand_Gate
 .ends
 
 .subckt sky130_fd_pr__nfet_g5v0d10v5_DTGLBV a_100_n2000# a_n100_n2088# a_n292_n2222#
@@ -81,18 +81,18 @@ X0 a_100_n6000# a_n100_n6097# a_n158_n6000# w_n358_n6297# sky130_fd_pr__pfet_g5v
 X0 a_n573_14984# a_n573_n15416# a_n703_n15546# sky130_fd_pr__res_xhigh_po_5p73 l=150
 .ends
 
-.subckt Comparator VDD Vinm Vinp Vout VSS
-Xsky130_fd_pr__nfet_g5v0d10v5_DTGLBV_2 VSS m1_25981_n1645# VSS m1_25981_n1645# sky130_fd_pr__nfet_g5v0d10v5_DTGLBV
+.subckt Comparator Vinm Vinp Vout VSS VDD
+Xsky130_fd_pr__nfet_g5v0d10v5_DTGLBV_2 VSS m1_29541_391# VSS m1_29541_391# sky130_fd_pr__nfet_g5v0d10v5_DTGLBV
 Xsky130_fd_pr__cap_mim_m3_2_AZGBXE_0 VSS Vout sky130_fd_pr__cap_mim_m3_2_AZGBXE
-XXM3 VDD VDD m1_27718_12003# m1_27718_12003# sky130_fd_pr__pfet_g5v0d10v5_U7VG7Q
-Xsky130_fd_pr__cap_mim_m3_2_AZGBXE_1 Vout m1_28569_18903# sky130_fd_pr__cap_mim_m3_2_AZGBXE
-XXM4 m1_28569_18903# VDD VDD m1_27718_12003# sky130_fd_pr__pfet_g5v0d10v5_U7VG7Q
-XXM6 m1_25981_n1645# VSS VSS Vout sky130_fd_pr__nfet_g5v0d10v5_Q3M7H8
-Xsky130_fd_pr__nfet_g5v0d10v5_94KJBV_0 m1_27975_9075# Vinm VSS m1_27718_12003# sky130_fd_pr__nfet_g5v0d10v5_94KJBV
-Xsky130_fd_pr__nfet_g5v0d10v5_94KJBV_1 m1_28569_18903# Vinp VSS m1_27975_9075# sky130_fd_pr__nfet_g5v0d10v5_94KJBV
-XXM9 m1_28569_18903# Vout VDD VDD sky130_fd_pr__pfet_g5v0d10v5_UX3D7Q
-Xsky130_fd_pr__res_xhigh_po_5p73_2WP2GG_0 VSS VDD m1_25981_n1645# sky130_fd_pr__res_xhigh_po_5p73_2WP2GG
-Xsky130_fd_pr__nfet_g5v0d10v5_DTGLBV_1 VSS m1_25981_n1645# VSS m1_27975_9075# sky130_fd_pr__nfet_g5v0d10v5_DTGLBV
+XXM3 VDD VDD m1_27692_9065# m1_27692_9065# sky130_fd_pr__pfet_g5v0d10v5_U7VG7Q
+Xsky130_fd_pr__cap_mim_m3_2_AZGBXE_1 Vout m1_29493_29419# sky130_fd_pr__cap_mim_m3_2_AZGBXE
+XXM4 m1_29493_29419# VDD VDD m1_27692_9065# sky130_fd_pr__pfet_g5v0d10v5_U7VG7Q
+XXM6 m1_29541_391# VSS VSS Vout sky130_fd_pr__nfet_g5v0d10v5_Q3M7H8
+Xsky130_fd_pr__nfet_g5v0d10v5_94KJBV_0 m1_27984_9065# Vinm VSS m1_27692_9065# sky130_fd_pr__nfet_g5v0d10v5_94KJBV
+Xsky130_fd_pr__nfet_g5v0d10v5_94KJBV_1 m1_29493_29419# Vinp VSS m1_27984_9065# sky130_fd_pr__nfet_g5v0d10v5_94KJBV
+XXM9 m1_29493_29419# Vout VDD VDD sky130_fd_pr__pfet_g5v0d10v5_UX3D7Q
+Xsky130_fd_pr__res_xhigh_po_5p73_2WP2GG_0 VSS VDD m1_29541_391# sky130_fd_pr__res_xhigh_po_5p73_2WP2GG
+Xsky130_fd_pr__nfet_g5v0d10v5_DTGLBV_1 VSS m1_29541_391# VSS m1_27984_9065# sky130_fd_pr__nfet_g5v0d10v5_DTGLBV
 .ends
 
 .subckt Ring_Counter Q0 Q1 Q3 Q4 Q5 Q6 Q7 Q8 Q9 Q10 Q11 Q14 Q15 VDD Q12 Q13 EN Q2
@@ -129,7 +129,7 @@ XXM6 GND Vref m1_1636_n831# GND sky130_fd_pr__nfet_g5v0d10v5_3Y2F6P
 X0 c1_n26_n1839# m3_n90_n1539# sky130_fd_pr__cap_mim_m3_1 l=6.88 w=6.88
 .ends
 
-.subckt CDAC_v3 b0 b1 b2 b3 b4 b5 b6 b7 OUT GND VDD
+.subckt CDAC_v3 b0 b1 b2 b3 b4 b5 b6 b7 OUT VDD GND
 Xswitch_0 GND VDD switch_0/Z GND VDD b1 switch
 Xunit_cap_190 OUT switch_6/Z unit_cap
 Xunit_cap_40 OUT switch_6/Z unit_cap
@@ -463,7 +463,7 @@ Xunit_cap_83 OUT switch_3/Z unit_cap
 Xunit_cap_94 OUT switch_5/Z unit_cap
 .ends
 
-.subckt SAR-ADC-using-Sky130-PDK VDD Vin Q0 Vbias EN Q1 CLK Q2 Q3 Q4 Q5 Q6 Q7 GND
+.subckt SAR-ADC-using-Sky130-PDK CLK EN GND Q0 Q1 Q2 Q3 Q4 Q5 Q6 Q7 Vbias VDD Vin
 XAnd_Gate_0 VDD And_Gate_0/A And_Gate_0/Vout CLK GND And_Gate
 XAnd_Gate_1 VDD And_Gate_1/A And_Gate_1/Vout CLK GND And_Gate
 XAnd_Gate_3 VDD And_Gate_3/A And_Gate_3/Vout CLK GND And_Gate
@@ -482,7 +482,7 @@ XD_FlipFlop_3 FFCLR Nand_Gate_3/B D_FlipFlop_3/Qbar Q4 VDD And_Gate_4/Vout D_Fli
 + GND D_FlipFlop
 XD_FlipFlop_4 FFCLR Nand_Gate_2/B D_FlipFlop_4/Qbar Q2 VDD And_Gate_2/Vout D_FlipFlop_7/D
 + GND D_FlipFlop
-XComparator_0 VDD CDAC_v3_0/OUT Vin D_FlipFlop_7/D Vbias Comparator
+XComparator_0 CDAC_v3_0/OUT Vin D_FlipFlop_7/D Vbias VDD Comparator
 XD_FlipFlop_5 FFCLR Nand_Gate_6/B D_FlipFlop_5/Qbar Q3 VDD And_Gate_3/Vout D_FlipFlop_7/D
 + GND D_FlipFlop
 XD_FlipFlop_6 FFCLR Nand_Gate_0/B D_FlipFlop_6/Qbar Q1 VDD And_Gate_1/Vout D_FlipFlop_7/D
@@ -490,16 +490,16 @@ XD_FlipFlop_6 FFCLR Nand_Gate_0/B D_FlipFlop_6/Qbar Q1 VDD And_Gate_1/Vout D_Fli
 XRing_Counter_0 FFCLR Nand_Gate_7/A Nand_Gate_5/A Nand_Gate_4/B Nand_Gate_4/A Nand_Gate_3/B
 + Nand_Gate_3/A Nand_Gate_6/B Nand_Gate_6/A Nand_Gate_2/B Nand_Gate_2/A Nand_Gate_1/B
 + Nand_Gate_1/A VDD Nand_Gate_0/B Nand_Gate_0/A EN Nand_Gate_5/B CLK GND Ring_Counter
-XNand_Gate_0 GND Nand_Gate_0/A Nand_Gate_0/B And_Gate_1/A VDD Nand_Gate
+XNand_Gate_0 GND Nand_Gate_0/A And_Gate_1/A Nand_Gate_0/B VDD Nand_Gate
 XD_FlipFlop_7 FFCLR Nand_Gate_1/B D_FlipFlop_7/Qbar Q0 VDD And_Gate_0/Vout D_FlipFlop_7/D
 + GND D_FlipFlop
-XNand_Gate_1 GND Nand_Gate_1/A Nand_Gate_1/B And_Gate_0/A VDD Nand_Gate
-XCDAC_v3_0 Q0 Q1 Q2 Q3 Q4 Q5 Q6 Q7 CDAC_v3_0/OUT GND VDD CDAC_v3
-XNand_Gate_2 GND Nand_Gate_2/A Nand_Gate_2/B And_Gate_2/A VDD Nand_Gate
-XNand_Gate_4 GND Nand_Gate_4/A Nand_Gate_4/B And_Gate_5/A VDD Nand_Gate
-XNand_Gate_3 GND Nand_Gate_3/A Nand_Gate_3/B And_Gate_4/A VDD Nand_Gate
-XNand_Gate_5 GND Nand_Gate_5/A Nand_Gate_5/B And_Gate_6/A VDD Nand_Gate
-XNand_Gate_6 GND Nand_Gate_6/A Nand_Gate_6/B And_Gate_3/A VDD Nand_Gate
-XNand_Gate_7 GND Nand_Gate_7/A FFCLR And_Gate_7/A VDD Nand_Gate
+XNand_Gate_1 GND Nand_Gate_1/A And_Gate_0/A Nand_Gate_1/B VDD Nand_Gate
+XCDAC_v3_0 Q0 Q1 Q2 Q3 Q4 Q5 Q6 Q7 CDAC_v3_0/OUT VDD GND CDAC_v3
+XNand_Gate_2 GND Nand_Gate_2/A And_Gate_2/A Nand_Gate_2/B VDD Nand_Gate
+XNand_Gate_4 GND Nand_Gate_4/A And_Gate_5/A Nand_Gate_4/B VDD Nand_Gate
+XNand_Gate_3 GND Nand_Gate_3/A And_Gate_4/A Nand_Gate_3/B VDD Nand_Gate
+XNand_Gate_5 GND Nand_Gate_5/A And_Gate_6/A Nand_Gate_5/B VDD Nand_Gate
+XNand_Gate_6 GND Nand_Gate_6/A And_Gate_3/A Nand_Gate_6/B VDD Nand_Gate
+XNand_Gate_7 GND Nand_Gate_7/A And_Gate_7/A FFCLR VDD Nand_Gate
 .ends
 
