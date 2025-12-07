@@ -44,6 +44,20 @@ You may also use the 3D viewer of Tiny Tapeout [TinyTapeout GDS Viewer](https://
 
 ## Results Summary
 
+### ECG 
+The ECG input signal used for biosensor testing was a normal sinus rhythm obtained from the [`MIT-BIH Arrhythmia Database`](https://physionet.org/content/mitdb/1.0.0/) at a frequency of 360 Hz. 
+
+<p align="center">
+  <img src="docs/ecg.png" alt="Overall Layout" width="1200"/>
+</p>
+
+### EMG
+For the EMG input signal, the data was obtained from [`Electromyography Data for Non-Invasive Naturally-Controlled Robotic Hand Prostheses`](https://ninapro.hevs.ch/instructions/DB3.html) and was sampled at a frequency of 2 kHz.
+
+<p align="center">
+  <img src="docs/emg.png" alt="Overall Layout" width="1200"/>
+</p>
+
 ### Typical-Typical (tt)
 
 | Parameter            | Pre-layout (min) | Pre-layout (typ) | Pre-layout (max) | Post-layout (min) | Post-layout (typ) | Post-layout (max) |
