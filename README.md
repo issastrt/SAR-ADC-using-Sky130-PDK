@@ -29,7 +29,7 @@ The generated schematic netlist can be found here: [`SAR-ADC-using-Sky130-PDK.sp
 You can also view the main schematic online: [Open in Xschem Viewer](https://xschem-viewer.com/?file=https://raw.githubusercontent.com/issastrt/SAR-ADC-using-Sky130-PDK/main/xschem/SAR-ADC-using-Sky130-PDK.sch)
 
 <p align="center">
-  <img src="docs/SAR-ADC-using-Sky130-PDK.png" alt="Overall Layout" width="1200"/>
+  <img src="docs/SAR-ADC-using-Sky130-PDK_clean.png" alt="Overall Layout" width="1200"/>
 </p>
 
 ## Layout
