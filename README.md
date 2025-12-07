@@ -52,7 +52,7 @@ The ECG input signal used for biosensor testing was a normal sinus rhythm obtain
 </p>
 
 ### EMG
-For the EMG input signal, the data was obtained from [`Electromyography Data for Non-Invasive Naturally-Controlled Robotic Hand Prostheses`](https://ninapro.hevs.ch/instructions/DB3.html) and was sampled at a frequency of 2 kHz.
+For the EMG input signal, the data was obtained from [`Electromyography Data for Non-Invasive Naturally-Controlled Robotic Hand Prostheses by Atzori et al. (2014)`](https://ninapro.hevs.ch/instructions/DB3.html) and was sampled at a frequency of 2 kHz.
 
 <p align="center">
   <img src="docs/emg.png" alt="Overall Layout" width="1200"/>
