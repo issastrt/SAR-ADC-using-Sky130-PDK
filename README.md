@@ -29,7 +29,7 @@ The generated schematic netlist can be found here: [`SAR-ADC-using-Sky130-PDK.sp
 You can also view the main schematic online: [Open in Xschem Viewer](https://xschem-viewer.com/?file=https://raw.githubusercontent.com/issastrt/SAR-ADC-using-Sky130-PDK/main/xschem/SAR-ADC-using-Sky130-PDK.sch)
 
 <p align="center">
-  <img src="docs/SAR-ADC-using-Sky130-PDK.png" alt="Overall Layout" width="1200"/>
+  <img src="docs/SAR-ADC-using-Sky130-PDK_clean.png" alt="Overall Layout" width="1200"/>
 </p>
 
 ## Layout
@@ -43,6 +43,20 @@ You may also use the 3D viewer of Tiny Tapeout [TinyTapeout GDS Viewer](https://
 </p>
 
 ## Results Summary
+
+### ECG 
+The ECG input signal used for biosensor testing was a normal sinus rhythm obtained from the [`MIT-BIH Arrhythmia Database`](https://physionet.org/content/mitdb/1.0.0/) at a frequency of 360 Hz. 
+
+<p align="center">
+  <img src="docs/ecg.png" alt="Overall Layout" width="1200"/>
+</p>
+
+### EMG
+For the EMG input signal, the data was obtained from [`Electromyography Data for Non-Invasive Naturally-Controlled Robotic Hand Prostheses by Atzori et al. (2014)`](https://ninapro.hevs.ch/instructions/DB3.html) and was sampled at a frequency of 2 kHz.
+
+<p align="center">
+  <img src="docs/emg.png" alt="Overall Layout" width="1200"/>
+</p>
 
 ### Typical-Typical (tt)
 
